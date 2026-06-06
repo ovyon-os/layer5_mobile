@@ -1,0 +1,106 @@
+{
+  "@@locale": "fr",
+  "@@last_modified": "2026-06-06",
+
+  "appTitle": "OVYON",
+
+  "dashboard": "Tableau de bord",
+
+  "search": "Rechercher...",
+
+  "assist": "Assistant",
+
+  "settings": "Paramètres",
+
+  "notifications": "Notifications",
+
+  "server_settings": "Paramètres du serveur",
+
+  "appearance": "Apparence",
+
+  "sensor_settings": "Paramètres des capteurs",
+
+  "notification_settings": "Paramètres des notifications",
+
+  "about": "À propos",
+
+  "welcome": "Bienvenue",
+
+  "discover": "Découvrir le serveur",
+
+  "login": "Connexion",
+
+  "devices": "Appareils",
+
+  "turn_on": "Allumer",
+
+  "turn_off": "Éteindre",
+
+  "online": "En ligne",
+
+  "offline": "Hors ligne",
+
+  "last_updated": "Mis à jour : {time}",
+
+  "no_devices": "Aucun appareil trouvé",
+
+  "attributes": "Attributs",
+
+  "history": "Historique",
+
+  "last_change": "Dernier changement",
+
+  "last_update": "Dernière mise à jour",
+
+  "updates_available": "{count} mise à jour disponible",
+
+  "updates_available_plural": "{count} mises à jour disponibles",
+
+  "current_temperature": "Température actuelle",
+
+  "target_temperature": "Température cible",
+
+  "light_on": "Allumée",
+
+  "light_off": "Éteinte",
+
+  "toggle": "Activer/Désactiver",
+
+  "no_history": "Aucune donnée historique",
+
+  "theme_mode": "Mode du thème",
+
+  "dark_mode": "Mode sombre",
+
+  "language": "Langue",
+
+  "connected": "Connecté",
+
+  "disconnected": "Déconnecté",
+
+  "connecting": "Connexion...",
+
+  "error": "Erreur",
+
+  "retry": "Réessayer",
+
+  "cancel": "Annuler",
+
+  "save": "Enregistrer",
+
+  "delete": "Supprimer",
+
+  "confirm": "Confirmer",
+
+  "settings_server": "Serveur",
+
+  "settings_sensors": "Capteurs",
+
+  "settings_notifications": "Notifications",
+
+  "settings_appearance": "Apparence",
+
+  "settings_about": "À propos",
+
+  "settings_disconnect": "Déconnexion"
+}
